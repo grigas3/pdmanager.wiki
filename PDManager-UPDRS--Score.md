@@ -1,0 +1,5 @@
+PDManager collects information about patient's motor status from the mobile device, the [MS band](https://www.microsoft.com/en-us/band), and  [Moticon](http://www.moticon.de/) insoles.
+
+Data from those sensors are mapped to UPDRS scale items in order to evaluate specific PD Symptoms. However, the number of UPDRS items that can be extracted from the PDManager sensors is only a subset of the full scale and therefore the total score is a sub-score of the UPDRS. In order to be able to use the literature findings on definition of fluctuating patients and wearing off a linear mapping from PDManager UPDRS to UPDRS Part III Score was attempted. The mapping was performed on the data from [PPMI](http://www.ppmi-info.org/about-ppmi/).
+
+![Bland Altman of PDManager UPDRS and UPDRS Part III](https://drive.google.com/open?id=14UeL_2y2x2pIrnezoArIPbVC2qgpgaPL)
